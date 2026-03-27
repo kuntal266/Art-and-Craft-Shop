@@ -1,0 +1,316 @@
+/* RESET */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+/* BODY */
+
+body{
+background:#f5f5f5;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:black;
+padding:15px 40px;
+}
+
+.logo{
+color:white;
+font-size:28px;
+font-weight:bold;
+}
+
+.navbar ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+.navbar a{
+text-decoration:none;
+color:white;
+font-size:16px;
+transition:0.3s;
+}
+
+.navbar a:hover{
+color:#ff6f61;
+}
+
+/* HERO SECTION */
+
+.hero{
+text-align:center;
+padding:120px;
+background:linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)),
+url("../images/painting1.jpg");
+background-size:cover;
+color:white;
+}
+
+.hero h2{
+font-size:40px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:18px;
+margin-bottom:20px;
+}
+
+.btn{
+background:#ff6f61;
+padding:12px 25px;
+color:white;
+text-decoration:none;
+border-radius:5px;
+}
+
+/* PAGE TITLE */
+
+.title{
+text-align:center;
+margin:40px;
+font-size:32px;
+}
+
+/* PRODUCT GRID */
+
+.products{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+padding:20px;
+}
+
+/* PRODUCT CARD */
+
+.card{
+background:white;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+padding:20px;
+text-align:center;
+width:250px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+border-radius:8px;
+margin-bottom:10px;
+}
+
+.card h3{
+margin:10px 0;
+}
+
+.card p{
+margin-bottom:10px;
+color:#555;
+}
+
+/* BUTTON */
+
+button{
+background:#ff6f61;
+border:none;
+color:white;
+padding:10px 20px;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#e85a4f;
+}
+
+/* ABOUT PAGE */
+
+.about{
+max-width:700px;
+margin:auto;
+padding:60px;
+text-align:center;
+line-height:1.6;
+}
+
+/* CONTACT FORM */
+
+.contact{
+display:flex;
+flex-direction:column;
+gap:15px;
+width:350px;
+margin:40px auto;
+}
+
+.contact input,
+.contact textarea{
+padding:12px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+.contact textarea{
+height:120px;
+}
+
+.contact button{
+width:150px;
+margin:auto;
+}
+
+/* CART */
+
+#cart-items{
+padding:30px;
+font-size:18px;
+text-align:center;
+}
+
+#total{
+text-align:center;
+font-size:22px;
+margin-bottom:40px;
+}
+
+/* FOOTER */
+
+footer{
+background:black;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media(max-width:768px){
+
+.navbar{
+flex-direction:column;
+gap:10px;
+}
+
+.navbar ul{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.hero{
+padding:80px;
+}
+
+.hero h2{
+font-size:28px;
+}
+
+.products{
+flex-direction:column;
+align-items:center;
+}
+
+}
+
+.hero{
+
+height:450px;
+
+background:
+linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+url("images/hero.jpg");
+
+background-size:cover;
+
+background-position:center;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+color:white;
+
+}
+
+/* LOGIN & REGISTER PAGE */
+
+form{
+width:350px;
+margin:80px auto;
+padding:30px;
+background:white;
+border-radius:8px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+form input{
+padding:12px;
+border:1px solid #ccc;
+border-radius:5px;
+font-size:14px;
+}
+
+form input:focus{
+outline:none;
+border-color:#ff6f61;
+}
+
+form button{
+background:#ff6f61;
+color:white;
+border:none;
+padding:12px;
+border-radius:5px;
+cursor:pointer;
+font-size:16px;
+}
+
+form button:hover{
+background:#e85a4f;
+}
+
+h2{
+text-align:center;
+margin-top:40px;
+}
+
+p{
+text-align:center;
+}
+
+p a{
+color:#ff6f61;
+text-decoration:none;
+font-weight:bold;
+}
+
+p a:hover{
+text-decoration:underline;
+}
